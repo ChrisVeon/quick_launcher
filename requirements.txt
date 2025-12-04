@@ -1,0 +1,21 @@
+# 主程序依赖
+PyQt6>=6.4.0
+qasync>=0.23.0
+
+# Web功能依赖
+aiohttp>=3.8.4
+aiofiles>=22.1.0
+beautifulsoup4>=4.11.1
+
+# 工具库依赖
+Pillow>=9.3.0
+
+# 打包工具
+pyinstaller>=5.8.0
+
+# 开发工具
+black>=22.12.0
+isort>=5.11.5
+flake8>=6.0.0
+pytest>=7.2.0
+pytest-asyncio>=0.20.3

@@ -1,0 +1,16 @@
+{
+    "shortcuts": [
+        {
+            "id": "9fe76a7c-d954-439d-94e5-860abf849c7e",
+            "type": "web",
+            "name": "ATK HUB",
+            "path": "https://hub.atk.pro/",
+            "icon_path": "D:\\Code\\Python\\quick_launcher\\config\\cache\\9fe76a7c-d954-439d-94e5-860abf849c7e.ico",
+            "created_at": "2025-11-29T16:12:00.405554"
+        }
+    ],
+    "settings": {
+        "grid_columns": 7,
+        "icon_size": 64
+    }
+}
